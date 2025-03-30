@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Properties For Sale - PingProperty</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Ping<span>Property</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="property.html">Property Listing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Find what you are looking for</h1>
+                <p>Find your dream home from our selection of eco-friendly properties</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Filters -->
+    <section class="container" style="margin-top: 3rem;">
+        <form class="filters" style="background-color: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+            <h3 style="margin-bottom: 1rem; color: #2e7d32;">Filter Properties</h3>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                <select name="price" style="padding: 0.5rem; border: 1px solid #ddd; border-radius: 4px;">
+                    <option value="any">Price Range</option>
+                    <option value="0-200">$0 - $200,000</option>
+                    <option value="200-400">$200,000 - $400,000</option>
+                    <option value="400+">$400,000+</option>
+                </select>
+                <select name="beds" style="padding: 0.5rem; border: 1px solid #ddd; border-radius: 4px;">
+                    <option value="any">Bedrooms</option>
+                    <option value="1+">1+</option>
+                    <option value="2+">2+</option>
+                    <option value="3+">3+</option>
+                    <option value="4+">4+</option>
+                </select>
+                <select name="type" style="padding: 0.5rem; border: 1px solid #ddd; border-radius: 4px;">
+                    <option value="any">Property Type</option>
+                    <option value="House">House</option>
+                    <option value="Condo">Condo</option>
+                    <option value="Townhouse">Townhouse</option>
+                    <option value="Land">Land</option>
+                </select>
+                <select name="saleRentFilter" style="padding: 0.5rem; border: 1px solid #ddd; border-radius: 4px;">
+                    <option value="any">Any</option>
+                    <option value="Sale">For Sale</option>
+                    <option value="Rent">For Rent</option>
+                </select>
+                <button class="btn">Apply Filters</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- Properties List -->
+    <section class="container">
+        <h2 class="section-title">Available Properties</h2>
+        <div class="properties"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>PingProperty</h3>
+                    <p>Finding your perfect green property since 2010.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="property.html">Properties Listing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>123 Green Avenue</li>
+                        <li>Eco City, EC 10101</li>
+                        <li>Phone: (123) 456-7890</li>
+                        <li>Email: info@greenestate.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 PingProperty. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="properties.js" defer></script>
+</body>
+</html>
