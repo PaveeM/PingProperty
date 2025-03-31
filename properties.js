@@ -138,60 +138,26 @@ function checkBeds(beds, filter)
     return true;
 }
 
-// Helper function to filter by property type
-// function checkType(type, filter)
-// {
-//     console.log('Type:', type, 'Filter:', filter); 
-//     if (filter === 'any')
-//     {
-//         return true; 
-//     }
-//     return type.trim().toLowerCase() === filter.trim().toLowerCase();
-// }
-
+//Helper function to filter by property type
 function checkType(type, filter)
 {
-    if (filter === 'House')
+    console.log('Type:', type, 'Filter:', filter); 
+    if (filter === 'any')
     {
-        return type === 'House';
+        return true; 
     }
-    if (filter === 'Condo')
-    {
-        return type === 'Condo';
-    }
-    if (filter === 'Land')
-    {
-        return type === 'Land';
-    }
-    if (filter === 'Townhouse')
-    {
-        return type === 'Townhouse';
-    }
-    return true; 
+    return type.trim().toLowerCase() === filter.trim().toLowerCase();
 }
 
-// Helper function to filter by sale/rent
-// function checkSaleRent(type, filter)
-// {
-//     console.log('Type:', type, 'Filter:', filter); // Debugging
-//     if (filter === 'any')
-//     {
-//         return true;
-//     }
-//     return type.trim().toLowerCase() === filter.trim().toLowerCase();
-// }
-
+//Helper function to filter by sale/rent
 function checkSaleRent(type, filter)
 {
-    if (filter === 'Sale')
+    console.log('Type:', type, 'Filter:', filter); // Debugging
+    if (filter === 'any')
     {
-        return type === 'Sale';
+        return true;
     }
-    if (filter === 'Rent')
-    {
-        return type === 'Rent';
-    }
-    return true; 
+    return type.trim().toLowerCase() === filter.trim().toLowerCase();
 }
 
 // Fetch properties when the page loads
