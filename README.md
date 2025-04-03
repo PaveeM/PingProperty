@@ -8,9 +8,9 @@ Features
 - Property Details: View detailed information about each property.
 
 Technologies Used
--Frontend
+- Frontend
 > HTML5: Structure of the web pages.
 > CSS3: Styling and layout.
-> JavaScript (Vanilla): Dynamic functionality and API integration.
-- Backend (Optional)
+> JavaScript : Dynamic functionality and API integration.
+- Backend
 > Google Apps Script: Used as a backend to fetch property data from Google Sheets.
