@@ -46,14 +46,13 @@ function displayProperties(properties)
             <div class="property-info">
                 <span class="badge">For ${property.SaleOrRent}</span> 
                 <span class="badge">${property.Type}</span> 
-                ${property.EcoCertified === 'Yes' ? '<span class="badge">Eco Certified</span>' : ''}
                 <h3>${property.Title}</h3>
                 <p>${property.Location}</p>
                 <p>${property.Bedrooms || '-'} Bed | ${property.Bathrooms || '-'} Bath | ${property.Area || '-'} sqm</p>
                 <p class="price">${property.Type === 'Sale' 
                     ? '$' + Number(property.Price).toLocaleString() 
                     : '$' + Number(property.Price).toLocaleString() + '/month'}</p>
-                <a href="#" class="btn">View Details</a>
+                <a href="property-detail.html?id=${property.id}" class="btn">View Details</a>
             </div>
         </div>
     `).join('');
