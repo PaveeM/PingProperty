@@ -8,8 +8,6 @@ async function fetchProperties()
     {
         const response = await fetch(sheetURL);
         const properties = await response.json();
-
-        // Filter properties based on page (sale/rent)
         const isSalePage = window.location.pathname.includes('for-sale');
         const filteredProperties = properties.filter(prop =>
             isSalePage ? prop.Type === 'Sale' : prop.Type === 'Rent'
