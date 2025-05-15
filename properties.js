@@ -46,10 +46,14 @@ function displayProperties(properties)
                 <span class="badge">${property.Type}</span> 
                 <h3>${property.Title}</h3>
                 <p>${property.Location}</p>
-                <p>${property.Bedrooms || '-'} Bed | ${property.Bathrooms || '-'} Bath | ${property.Area || '-'} sqm</p>
+                <p>
+                    ${property.Bedrooms > 0 ? property.Bedrooms + ' Bed' : ''} 
+                    ${property.Bathrooms > 0 ? '| ' + property.Bathrooms + ' Bath' : ''} 
+                    ${property.Area ? '' + property.Area + ' sqm' : ''}
+                </p>
                 <p class="price">${property.Type === 'Sale' 
-                    ? '$' + Number(property.Price).toLocaleString() 
-                    : '$' + Number(property.Price).toLocaleString() + '/month'}</p>
+                    ? '฿' + Number(property.Price).toLocaleString() 
+                    : '฿' + Number(property.Price).toLocaleString() + '/month'}</p>
                 <a href="property-detail.html?id=${property.id}" class="btn">View Details</a>
             </div>
         </div>
