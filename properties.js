@@ -49,7 +49,7 @@ function displayProperties(properties)
                 <p>
                     ${property.Bedrooms > 0 ? property.Bedrooms + ' Bed' : ''} 
                     ${property.Bathrooms > 0 ? '| ' + property.Bathrooms + ' Bath |' : ''} 
-                    ${property.Area ? '' + property.Area + ' ตารางวา (SQM)' : ''}
+                    ${property.Area ? '' + property.Area + ' ตารางวา (sqm)' : ''}
                 </p>
                 <p class="price">
                     ฿${Number(property.Price).toLocaleString()} 
