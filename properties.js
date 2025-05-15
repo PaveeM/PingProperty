@@ -48,12 +48,13 @@ function displayProperties(properties)
                 <p>${property.Location}</p>
                 <p>
                     ${property.Bedrooms > 0 ? property.Bedrooms + ' Bed' : ''} 
-                    ${property.Bathrooms > 0 ? '| ' + property.Bathrooms + ' Bath' : ''} 
-                    ${property.Area ? '' + property.Area + ' sqm' : ''}
+                    ${property.Bathrooms > 0 ? '| ' + property.Bathrooms + ' Bath |' : ''} 
+                    ${property.Area ? '' + property.Area + ' ตารางวา (SQM)' : ''}
                 </p>
-                <p class="price">${property.Type === 'Sale' 
-                    ? '฿' + Number(property.Price).toLocaleString() 
-                    : '฿' + Number(property.Price).toLocaleString() + '/month'}</p>
+                <p class="price">
+                    ฿${Number(property.Price).toLocaleString()} 
+                    ${property.SaleOrRent === 'Rent' ? '/month' : ''}
+                </p>
                 <a href="property-detail.html?id=${property.id}" class="btn">View Details</a>
             </div>
         </div>
