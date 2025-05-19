@@ -55,10 +55,18 @@ function displayProperties(properties)
                     ฿${Number(property.Price).toLocaleString()} 
                     ${property.SaleOrRent === 'Rent' ? '/month' : ''}
                 </p>
-                <a href="property-detail.html?id=${property.id}" class="btn">View Details</a>
+                <a href="property-detail.html?id=${property.id}" class="btn view-detail-btn" data-property='${encodeURIComponent(JSON.stringify(property))}'>View Details</a>
             </div>
         </div>
     `).join('');
+
+    // Add event listeners to "View Details" buttons
+    document.querySelectorAll('.view-detail-btn').forEach(btn => {
+        btn.addEventListener('click', function(e) {
+            // Store property data in sessionStorage
+            sessionStorage.setItem('selectedProperty', this.getAttribute('data-property'));
+        });
+    });
 }
 
 // Setup filters for dynamic interaction
