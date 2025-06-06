@@ -8,7 +8,6 @@ function renderPropertyDetail(property) {
         <div class="property-detail-card">
             <div class="property-info">
                 <h1>${property.Title}</h1>
-                <p>${property.Description || 'No description available.'}</p>
                 <p><strong>Type:</strong> ${property.Type}</p>
                 <p><strong>Location:</strong> ${property.Location}</p>
                 <p><strong>Price:</strong> ฿${Number(property.Price).toLocaleString()}${property.SaleOrRent === 'Rent' ? '/month' : ''}</p>
