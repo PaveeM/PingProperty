@@ -42,19 +42,27 @@ function displayProperties(properties)
         <div class="property-card">
             <div class="property-img" style="background-image: url('${property.ImageURL || 'https://via.placeholder.com/300x169'}');"></div>
             <div class="property-info">
-                <span class="badge">For ${property.SaleOrRent}</span> 
-                <span class="badge">${property.Type}</span> 
+                <div class="property-badges">
+                    <span class="badge">For ${property.SaleOrRent}</span>
+                    <span class="badge">${property.Type}</span>
+                </div>
                 <h3>${property.Title}</h3>
-                <p>${property.Location}</p>
-                <p>
-                    ${property.Bedrooms > 0 ? property.Bedrooms + ' Bed' : ''} 
-                    ${property.Bathrooms > 0 ? '| ' + property.Bathrooms + ' Bath |' : ''} 
-                    ${property.Area ? '' + property.Area + ' ตารางวา (SQM)' : ''}
-                </p>
-                <p class="price">
-                    ฿${Number(property.Price).toLocaleString()} 
-                    ${property.SaleOrRent === 'Rent' ? '/month' : ''}
-                </p>
+                <hr class="property-divider">
+                <div class="property-detail-row">
+                    <span class="detail-icon">📍</span>
+                    <span>${property.Location}</span>
+                </div>
+                ${(property.Bedrooms > 0 || property.Bathrooms > 0 || property.Area) ? `
+                <div class="property-detail-row">
+                    <span class="detail-icon">🏠</span>
+                    <span>
+                        ${property.Bedrooms > 0 ? property.Bedrooms + ' Bed' : ''}${property.Bedrooms > 0 && property.Bathrooms > 0 ? ' &nbsp;|&nbsp; ' : ''}${property.Bathrooms > 0 ? property.Bathrooms + ' Bath' : ''}${(property.Bedrooms > 0 || property.Bathrooms > 0) && property.Area ? ' &nbsp;|&nbsp; ' : ''}${property.Area ? property.Area + ' ตารางวา (SQM)' : ''}
+                    </span>
+                </div>` : ''}
+                <div class="property-detail-row property-price-row">
+                    <span class="detail-icon">💰</span>
+                    <span class="price">฿${Number(property.Price).toLocaleString()}${property.SaleOrRent === 'Rent' ? ' /month' : ''}</span>
+                </div>
                 <a href="property-detail.html?id=${property.id}" class="btn view-detail-btn" data-property='${encodeURIComponent(JSON.stringify(property))}'>View Details</a>
             </div>
         </div>
