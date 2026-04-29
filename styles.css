@@ -207,6 +207,23 @@ nav {
     font-size: 0.8rem;
 }
 
+/* Property Detail Description */
+.house-detail-section {
+    margin-top: 0.5rem;
+}
+
+.detail-thai,
+.detail-english {
+    color: #555;
+    line-height: 1.8;
+    margin-top: 0.6rem;
+}
+
+.detail-english {
+    padding-top: 0.6rem;
+    border-top: 1px solid #e0e0e0;
+}
+
 /* About Section */
 .about {
     background-color: #e8f5e9;
