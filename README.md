@@ -14,3 +14,6 @@ Technologies Used
 > JavaScript : Dynamic functionality and API integration.
 - Backend
 > Google Apps Script: Used as a backend to fetch property data from Google Sheets.
+
+## How It Works (System Design)
+For an easy-to-follow overview of how the website, Google Sheets, and Vercel work together, see [How PingProperty Works](docs/SYSTEM_DESIGN.md).
