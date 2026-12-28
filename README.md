@@ -15,5 +15,5 @@ Technologies Used
 - Backend
 > Google Apps Script: Used as a backend to fetch property data from Google Sheets.
 
-## Architecture & System Design
-For a detailed explanation of the application architecture, data flow diagrams, `sessionStorage` cache-first strategy, data model, and deployment setup, see the [System Design Document](docs/SYSTEM_DESIGN.md).
+## How It Works (System Design)
+For an easy-to-follow overview of how the website, Google Sheets, and Vercel work together, see [How PingProperty Works](docs/SYSTEM_DESIGN.md).
